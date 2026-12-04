@@ -1,6 +1,18 @@
 {
+  "FAAG": {
+    "_url": "https://caasanwebsitestorage.blob.core.windows.net/aerodrone-and-helicompter-directory/FAAG.pdf",
+    "karten": {}
+  },
+  "FAKD": {
+    "_url": "https://caasanwebsitestorage.blob.core.windows.net/aerodrone-and-helicompter-directory/FAKD%20AD2.pdf",
+    "karten": {}
+  },
   "FAMS": {
     "_url": "https://caasanwebsitestorage.blob.core.windows.net/aerodrone-and-helicompter-directory/FAMS%20-%20Millvale.pdf",
+    "karten": {}
+  },
+  "FATA": {
+    "_url": "https://caasanwebsitestorage.blob.core.windows.net/aerodrone-and-helicompter-directory/FATA%20AD.pdf",
     "karten": {}
   }
 }
