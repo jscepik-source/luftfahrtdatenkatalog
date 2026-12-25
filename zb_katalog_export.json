@@ -3,26 +3,41 @@
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
       "ZBAA-BEIJING/Capital": "https://eaip.flyisfp.com/#/eAIP",
-      "ZBAA-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
-      "ZBAA-2P-1:APDC RWY01/36L/36R": "https://eaip.flyisfp.com/#/eAIP",
-      "ZBAA-2P-2:APDC RWY18L/18R/19": "https://eaip.flyisfp.com/#/eAIP",
-      "ZBAA-2R-1:GMC Taxiing Route": "https://eaip.flyisfp.com/#/eAIP",
-      "ZBAA-2R-2:GMC Taxiing Route RWY36R": "https://eaip.flyisfp.com/#/eAIP",
-      "ZBAA-2R-3:GMC Taxiing Route RWY01": "https://eaip.flyisfp.com/#/eAIP"
+      "ZBAA-0G-1:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZBAA-0G-2:DGS": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZBOW": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZBOW-BAOTOU/Donghe": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
   "ZBSJ": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
-      "ZBSJ-SHIJIAZHUANG/Zhengding": "https://eaip.flyisfp.com/#/eAIP",
-      "ZBSJ-5N-3:IAC NDB RWY15": "https://eaip.flyisfp.com/#/eAIP",
-      "ZBSJ-5N-4:IAC NDB RWY33": "https://eaip.flyisfp.com/#/eAIP"
+      "ZBSJ-SHIJIAZHUANG/Zhengding": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZBTJ": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZBTJ-TIANJIN/Binhai": "https://eaip.flyisfp.com/#/eAIP",
+      "ZBTJ-6:ATCSMAC": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZBYC": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZBYC-YUNCHENG/Yanhu": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
   "ZBYN": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
-      "ZBYN-TAIYUAN/Wusu": "https://eaip.flyisfp.com/#/eAIP"
+      "ZBYN-TAIYUAN/Wusu": "https://eaip.flyisfp.com/#/eAIP",
+      "ZBYN-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZBYN-2P-1:APDC": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
   "ZGGG": {
@@ -42,121 +57,382 @@
       "ZGGG-2R-9:GMC Taxiing Route RWY02L": "https://eaip.flyisfp.com/#/eAIP",
       "ZGGG-2R-10:GMC Taxiing Route RWY20R": "https://eaip.flyisfp.com/#/eAIP",
       "ZGGG-2R-11:GMC Taxiing Route RWY03": "https://eaip.flyisfp.com/#/eAIP",
-      "ZGGG-2R-12:GMC Taxiing Route RWY21": "https://eaip.flyisfp.com/#/eAIP"
+      "ZGGG-2R-12:GMC Taxiing Route RWY21": "https://eaip.flyisfp.com/#/eAIP",
+      "ZGGG-3V-11:SID RWY01L/01R/02L/02R/03/19L/19R/20L/20R(APEKU)": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
-  "ZHHH": {
+  "ZGKL": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
-      "ZHHH-WUHAN/Tianhe": "https://eaip.flyisfp.com/#/eAIP"
+      "ZGKL-GUILIN/Liangjiang": "https://eaip.flyisfp.com/#/eAIP",
+      "ZGKL-3V-2:SID RWY01/19(AKIDU)": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
-  "ZJQH": {
+  "ZGSZ": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
-      "ZJQH-QIONGHAI/Boao": "https://eaip.flyisfp.com/#/eAIP"
+      "ZGSZ-SHENZHEN/Baoan": "https://eaip.flyisfp.com/#/eAIP",
+      "ZGSZ-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZGSZ-2A-2:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZGSZ-2P-1:APDC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZGSZ-2R-1:GMC Taxiing Route RWY16L/16R/34L/34R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZGSZ-2R-2:GMC Taxiing Route RWY16L/34R": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
-  "ZJSY": {
+  "ZHEC": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
-      "ZJSY-SANYA/Phoenix": "https://eaip.flyisfp.com/#/eAIP"
+      "ZHEC-EZHOU/Huahu": "https://eaip.flyisfp.com/#/eAIP",
+      "ZHEC-2R-1:GMC Taxiing Route RWY01L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZHEC-2R-2:GMC Taxiing Route RWY19R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZHEC-2R-3:GMC Taxiing Route RWY01R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZHEC-2R-4:GMC Taxiing Route RWY19L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZHEC-2R-5:GMC Taxiing Route RWY01L/01R/19L/19R": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
-  "ZSCN": {
+  "ZLIC": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
-      "ZSCN-NANCHANG/Changbei": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSCN-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSCN-2:APDC": "https://eaip.flyisfp.com/#/eAIP"
+      "ZLIC-YINCHUAN/Hedong": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3P-1:SID RNAV RWY03(DOXED)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3P-2:SID RNAV RWY03(DOMVA)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3P-3:SID RNAV RWY03(BELIP)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3P-4:SID RNAV RWY03(OPULI)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3P-5:SID RNAV RWY21(DOXED)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3P-6:SID RNAV RWY21(DOMVA)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3P-7:SID RNAV RWY21(BELIP)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3P-8:SID RNAV RWY21(OPULI)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3V-1:SID RWY03(DOXED)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3V-2:SID RWY03(DOMVA)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3V-3:SID RWY03(BELIP)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3V-4:SID RWY03(OPULI)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3V-5:SID RWY21(DOXED)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3V-6:SID RWY21(DOMVA)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3V-7:SID RWY21(BELIP)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-3V-8:SID RWY21(OPULI)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4P-1:STAR RNAV RWY03(AGVEN)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4P-2:STAR RNAV RWY03(IDGOB)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4P-3:STAR RNAV RWY03(LUVKO)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4P-4:STAR RNAV RWY03(OPULI)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4P-5:STAR RNAV RWY21(AGVEN)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4P-6:STAR RNAV RWY21(IDGOB)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4P-7:STAR RNAV RWY21(LUVKO)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4P-8:STAR RNAV RWY21(OPULI)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4V-1:STAR RWY03(AGVEN)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4V-2:STAR RWY03(IDGOB)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4V-3:STAR RWY03(LUVKO)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4V-4:STAR RWY03(OPULI)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4V-5:STAR RWY21(AGVEN)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4V-6:STAR RWY21(IDGOB)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4V-7:STAR RWY21(LUVKO)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-4V-8:STAR RWY21(OPULI)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-5L-1:IAC RNAV ILS/DME z RWY03": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-5L-2:IAC ILS/DME y RWY03": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-5L-3:IAC RNAV ILS/DME z RWY21": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-5L-4:IAC ILS/DME y RWY21": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-5V-1:IAC VOR/DME RWY03": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-5V-2:IAC VOR/DME RWY21": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLIC-6A-1:AOC": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZLLL": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZLLL-LANZHOU/Zhongchuan": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZLXN": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZLXN-XINING/Caojiapu": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLXN-0C-1:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLXN-0C-2:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLXN-1M-1:ATCSMAC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLXN-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLXN-2P-1:APDC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLXN-5L-1:IAC RNP ILS/DME z RWY11": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLXN-5L-2:IAC ILS/DME y RWY11": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLXN-5L-3:IAC RNP ILS/DME z RWY29": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZLXY": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZLXY-XI'AN/Xianyang": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLXY-2R-2:GMC Taxiing Route RWY06L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLXY-2R-3:GMC Taxiing Route RWY24R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLXY-2R-7:GMC Taxiing Route RWY06L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZLXY-2R-8:GMC Taxiing Route RWY24R": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZPLJ": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZPLJ-LIJIANG/Sanyi": "https://eaip.flyisfp.com/#/eAIP",
+      "ZPLJ-1M-1:ATCSMAC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZPLJ-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZPLJ-2P-1:APDC": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZSAM": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZSAM-XIAMEN/Xiang'an": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0G-1:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0G-2:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0G-3:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0G-4:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0G-5:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0W-1:WAYPOINT LIST": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0C-1:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0C-2:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0C-3:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0C-4:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0C-5:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0C-6:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-0C-7:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2A-2:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2P-1:APDC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2R-1:GMC Taxiing Route RWY07": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2R-2:GMC Taxiing Route RWY25": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2R-3:GMC Taxiing Route RWY07": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2R-4:GMC Taxiing Route RWY25": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2R-5:GMC Taxiing Route RWY06": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2R-6:GMC Taxiing Route RWY24": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2R-7:GMC Taxiing Route RWY07": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2R-8:GMC Taxiing Route RWY25": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2R-9:GMC Taxiing Route RWY06": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2R-10:GMC Taxiing Route RWY24": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-2R-11:GMC Taxiing Route": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-3P-1:SID RNAV RWY06/07(BUPDU)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-3P-2:SID RNAV RWY06/07(NUSPA/APAKA)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-3P-3:SID RNAV RWY24/25(BUPDU)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-3P-4:SID RNAV RWY24/25(NUSPA/APAKA)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-3V-1:SID RWY06/07": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-3V-2:SID RWY24/25": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-4P-1:STAR RNAV RWY06/07": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-4P-2:STAR RNAV RWY24/25": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-4V-1:STAR RWY06/07": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-4V-2:STAR RWY24/25": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-5L-1:IAC RNAV ILS/DME z RWY06": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-5L-2:IAC ILS/DME y RWY06": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-5L-3:IAC RNAV ILS/DME z RWY07": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-5L-4:IAC ILS/DME y RWY07": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-5L-5:IAC RNAV ILS/DME z RWY24": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-5L-6:IAC ILS/DME y RWY24": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-5L-7:IAC RNAV ILS/DME z RWY25": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-5L-8:IAC ILS/DME y RWY25": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-5V-1:IAC VOR/DME RWY06": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-5V-2:IAC VOR/DME RWY24": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-6A-1:AOC RWY06/24": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSAM-6A-2:AOC RWY07/25": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
   "ZSFZ": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
       "ZSFZ-FUZHOU/Changle": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSFZ-0W-1:WAYPOINT LIST": "https://eaip.flyisfp.com/#/eAIP",
       "ZSFZ-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSFZ-2P-1:APDC": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSFZ-6A-2:AOC RWY04/22": "https://eaip.flyisfp.com/#/eAIP"
+      "ZSFZ-2P-1:APDC": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZSJN": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZSJN-JINAN/Yaoqiang": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSJN-2A-2:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSJN-2R-1:GMC Taxiing Route RWY01": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSJN-2R-2:GMC Taxiing Route RWY19": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSJN-2R-3:GMC Taxiing Route RWY01": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSJN-2R-4:GMC Taxiing Route RWY01": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSJN-2R-5:GMC Taxiing Route RWY19": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSJN-2R-6:GMC Taxiing Route RWY19": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZSNJ": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZSNJ-NANJING/Lukou": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSNJ-1A:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSNJ-1B:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSNJ-2A:APDC": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZSOF": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZSOF-HEFEI/Xinqiao": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-0W-1:WAYPOINT LIST": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-0C-1:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-0C-2:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-0C-3:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-0C-4:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-0C-5:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-0C-6:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-0C-7:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-1D-1:FDA": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-2P-1:APDC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-2R-1:GMC Taxiing Route RWY15": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-2R-2:GMC Taxiing Route RWY15": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-2R-3:GMC Taxiing Route RWY33": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-2R-4:GMC Taxiing Route RWY33": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-3P-1:SID RNAV RWY15(BIPIM/KAGVO)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-3P-2:SID RNAV RWY15(MADUK/OREVO/IKUBA)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-3P-3:SID RNAV RWY33(BIPIM/KAGVO)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-3P-4:SID RNAV RWY33(MADUK/OREVO/IKUBA)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-3V-1:SID RWY15": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-3V-2:SID RWY33": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-4P-1:STAR RNAV RWY15(BIPIM/KAGVO)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-4P-2:STAR RNAV RWY15(MADUK/OREVO/MIDOX)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-4P-3:STAR RNAV RWY33(BIPIM/KAGVO)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-4P-4:STAR RNAV RWY33(MADUK/OREVO/MIDOX)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-4V-1:STAR RWY15": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-4V-2:STAR RWY33": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-5L-1:IAC RNAV ILS/DME z RWY15": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-5L-2:IAC ILS/DME y RWY15": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-5L-3:IAC RNAV ILS/DME z RWY33": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-5L-4:IAC ILS/DME y RWY33": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-5V-1:IAC VOR/DME RWY15": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-5V-2:IAC VOR/DME RWY33": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSOF-6A-1:AOC": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
   "ZSPD": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
       "ZSPD-SHANGHAI/Pudong": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSPD-6A-1:AOC RWY17L/35R": "https://eaip.flyisfp.com/#/eAIP"
+      "ZSPD-0G-1:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-2:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-3:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-4:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-5:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-6:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-7:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-8:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-9:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-10:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-11:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-12:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-13:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-14:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-0G-15:DGS": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2A-2:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2R-1:GMC Operation area": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2R-2:GMC Taxiing Route RWY17L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2R-3:GMC Taxiing Route RWY17L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2R-4:GMC Taxiing Route RWY34L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2R-5:GMC Taxiing Route RWY34L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2R-6:GMC Taxiing Route RWY34L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2R-7:GMC Taxiing Route RWY35R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2R-8:GMC Taxiing Route RWY16L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2R-9:GMC Taxiing Route RWY34R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2R-10:GMC Taxiing Route RWY16R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2R-11:GMC Taxiing Route RWY34L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-2R-12:GMC Taxiing Route RWY35R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-5L-17:IAC RNAV CAT-II/III ILS/DME x RWY34L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSPD-5L-18:IAC CAT-II/III ILS/DME w RWY34L": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZSQZ": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZSQZ-QUANZHOU/Jinjiang": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-0W-1:WAYPOINT LIST": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-0C-1:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-0C-2:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-0C-3:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-0C-4:DATABASE CODING TABLE": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-2P-1:APDC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-3P-1:SID RNP RWY03": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-3P-2:SID RNP RWY21": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-3V-1:SID RWY03": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-3V-2:SID RWY21": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-4P-1:STAR RNP RWY03": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-4P-2:STAR RNP RWY21": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-4V-1:STAR RWY03 (FQG)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-4V-2:STAR RWY03 (TEBON)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-4V-3:STAR RWY21": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-5L-1:IAC RNP ILS/DME z RWY03": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-5L-2:IAC ILS/DME y RWY03": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-5L-3:IAC RNP ILS/DME z RWY21": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-5L-4:IAC ILS/DME y RWY21": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-5V-1:IAC VOR/DME RWY03": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-5V-2:IAC VOR/DME RWY21": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSQZ-6A-1:AOC": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
   "ZSSS": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
       "ZSSS-SHANGHAI/Hongqiao": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSSS-0G-1:DGS(1)": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSSS-0G-2:DGS(1)": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSSS-0G-3:DGS(1)": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSSS-0G-4:DGS(1)": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSSS-0G-5:DGS(2)": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSSS-0G-6:DGS(2)": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSSS-0G-7:DGS(2)": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSSS-0G-8:DGS(3)": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSSS-0G-9:DGS(3)": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSSS-0G-10:DGS(3)": "https://eaip.flyisfp.com/#/eAIP"
+      "ZSSS-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSSS-2A-2:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSSS-2R-1:GMC Taxiing Route RWY18L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSSS-2R-2:GMC Taxiing Route RWY36R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSSS-2R-3:GMC Taxiing Route RWY18L/18R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSSS-2R-4:GMC Taxiing Route RWY36L/36R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSSS-2R-5:GMC Taxiing Route RWY36R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSSS-2R-6:GMC Taxiing Route RWY18L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSSS-2R-7:GMC Taxiing Route RWY18R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSSS-2R-8:GMC Taxiing Route RWY36L": "https://eaip.flyisfp.com/#/eAIP",
+      "ZSSS-6A-1:AOC RWY18L/36R": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
-  "ZSWX": {
+  "ZSTX": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
-      "ZSWX-WUXI/Shuofang": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSWX-10A:IAC ILS/DME y RWY03": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSWX-10B:IAC ILS/DME y RWY21": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSWX-10C:IAC VOR/DME RWY03": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSWX-10D:IAC VOR/DME RWY21": "https://eaip.flyisfp.com/#/eAIP"
+      "ZSTX-HUANGSHAN/Tunxi": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
-  "ZSYA": {
+  "ZSYN": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
-      "ZSYA-YANGZHOU/Taizhou": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-3P-1:SID RNP RWY17": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-3P-2:SID RNP RWY35": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-3V-1:SID RWY17": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-3V-2:SID RWY35": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-4P-1:STAR RNP RWY17": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-4P-2:STAR RNP RWY35": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-4V-1:STAR RWY17": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-4V-2:STAR RWY35": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-5L-1:IAC RNP ILS/DME z RWY17": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-5L-2:IAC ILS/DME y RWY17": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-5L-3:IAC RNP ILS/DME z RWY35": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-5L-4:IAC ILS/DME y RWY35": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-5V-1:IAC VOR/DME RWY17": "https://eaip.flyisfp.com/#/eAIP",
-      "ZSYA-5V-2:IAC VOR/DME RWY35": "https://eaip.flyisfp.com/#/eAIP"
+      "ZSYN-YANCHENG/Nanyang": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
-  "ZWTN": {
+  "ZUCK": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
-      "ZWTN-HETIAN/Kungang": "https://eaip.flyisfp.com/#/eAIP"
+      "ZUCK-CHONGQING/Jiangbei": "https://eaip.flyisfp.com/#/eAIP",
+      "ZUCK-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZUCK-2P-1:APDC": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZULS": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZULS-LHASA/Konggar": "https://eaip.flyisfp.com/#/eAIP",
+      "ZULS-1A:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZULS-1B:ADC": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZWSH": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZWSH-KASHI/Laining": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
   "ZWYN": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
       "ZWYN-ILI/Yining": "https://eaip.flyisfp.com/#/eAIP",
-      "ZWYN-3V-1:SID RWY06": "https://eaip.flyisfp.com/#/eAIP",
-      "ZWYN-3V-2:SID RWY24": "https://eaip.flyisfp.com/#/eAIP",
-      "ZWYN-4V-1:STAR RWY06": "https://eaip.flyisfp.com/#/eAIP",
-      "ZWYN-4V-2:STAR RWY24": "https://eaip.flyisfp.com/#/eAIP",
-      "ZWYN-5L-1:IAC ILS/DME RWY06": "https://eaip.flyisfp.com/#/eAIP",
-      "ZWYN-5V-1:IAC VOR/DME RWY06": "https://eaip.flyisfp.com/#/eAIP",
-      "ZWYN-5V-2:IAC VOR/DME RWY24": "https://eaip.flyisfp.com/#/eAIP"
+      "ZWYN-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
   "ZYHB": {
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
-      "ZYHB-HARBIN/Taiping": "https://eaip.flyisfp.com/#/eAIP"
+      "ZYHB-HARBIN/Taiping": "https://eaip.flyisfp.com/#/eAIP",
+      "ZYHB-2A-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZYHB-2A-2:ADC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZYHB-2P-1:APDC": "https://eaip.flyisfp.com/#/eAIP",
+      "ZYHB-3P-15:SID RNAV RWY23R(KETOV)": "https://eaip.flyisfp.com/#/eAIP",
+      "ZYHB-6A-1:AOC RWY05L/23R": "https://eaip.flyisfp.com/#/eAIP",
+      "ZYHB-6A-2:AOC RWY05R/23L": "https://eaip.flyisfp.com/#/eAIP"
     }
   },
   "ZYJM": {
@@ -169,8 +445,13 @@
     "_url": "https://eaip.flyisfp.com/#/eAIP",
     "karten": {
       "ZYTL-DALIAN/Zhoushuizi": "https://eaip.flyisfp.com/#/eAIP",
-      "ZYTL-1:ADC": "https://eaip.flyisfp.com/#/eAIP",
-      "ZYTL-2:APDC": "https://eaip.flyisfp.com/#/eAIP"
+      "ZYTL-6:ATCSMAC": "https://eaip.flyisfp.com/#/eAIP"
+    }
+  },
+  "ZYTX": {
+    "_url": "https://eaip.flyisfp.com/#/eAIP",
+    "karten": {
+      "ZYTX-SHENYANG/Taoxian": "https://eaip.flyisfp.com/#/eAIP"
     }
   }
 }
